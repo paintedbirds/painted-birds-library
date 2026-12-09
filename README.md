@@ -1,6 +1,6 @@
 # Painted Birds Skills
 
-Claude Code skills from [Painted Birds](https://paintedbirds.com), a design and development studio. Each one comes from real client work and works on any project.
+Claude Code skills from Painted Birds, a design and development studio. Each one comes from real client work and works on any project.
 
 Licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE).
 
