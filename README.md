@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Painted Birds Library" width="100%"></p>
+
 # Painted Birds Library
 
 Claude Code skills from Painted Birds, a design and development studio. Each one comes from real client work and works on any project.
