@@ -9,6 +9,7 @@ Licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE).
 | Skill | Use for |
 |---|---|
 | [`rapid-mvp`](skills/rapid-mvp/SKILL.md) | Plan and ship an MVP to production in under an hour on React, Vite, TypeScript, Tailwind and Supabase |
+| [`vibecoded-audit`](skills/vibecoded-audit/SKILL.md) | Audit a codebase built with AI tools (Lovable, Bolt, Claude, Cursor) on React, Supabase and Netlify, and write the report |
 
 ## Use a skill
 
