@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Painted Birds Library" width="100%"></p>
+<p align="center"><img src="assets/banner-library.png" alt="Painted Birds Library" width="100%"></p>
 
 # Painted Birds Library
 
