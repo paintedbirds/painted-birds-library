@@ -1,4 +1,4 @@
-# Painted Birds Skills
+# Painted Birds Library
 
 Claude Code skills from Painted Birds, a design and development studio. Each one comes from real client work and works on any project.
 
