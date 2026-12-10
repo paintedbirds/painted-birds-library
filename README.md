@@ -10,11 +10,11 @@ Licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE).
 
 | Skill | Use for |
 |---|---|
-| [`rapid-mvp`](skills/rapid-mvp/SKILL.md) | Plan and ship an MVP to production in under an hour on React, Vite, TypeScript, Tailwind and Supabase |
-| [`vibecoded-audit`](skills/vibecoded-audit/SKILL.md) | Audit a codebase built with AI tools (Lovable, Bolt, Claude, Cursor) on React, Supabase and Netlify, and write the report |
-| [`deploy-check`](skills/deploy-check/SKILL.md) | Go to production without surprises: backend first, live data, public errors, DNS and SSL |
-| [`human-writing`](skills/human-writing/SKILL.md) | Write, audit or rewrite copy so it does not sound AI generated, in English or Spanish |
-| [`geo-aeo`](skills/geo-aeo/SKILL.md) | Write or rewrite content so AI engines cite it and answer boxes feature it |
+| <img src="skills/rapid-mvp/assets/logo.svg" width="28" alt=""> [`rapid-mvp`](skills/rapid-mvp) | Plan and ship an MVP to production in under an hour on React, Vite, TypeScript, Tailwind and Supabase |
+| <img src="skills/vibecoded-audit/assets/logo.svg" width="28" alt=""> [`vibecoded-audit`](skills/vibecoded-audit) | Audit a codebase built with AI tools (Lovable, Bolt, Claude, Cursor) on React, Supabase and Netlify, and write the report |
+| <img src="skills/deploy-check/assets/logo.svg" width="28" alt=""> [`deploy-check`](skills/deploy-check) | Go to production without surprises: backend first, live data, public errors, DNS and SSL |
+| <img src="skills/human-writing/assets/logo.svg" width="28" alt=""> [`human-writing`](skills/human-writing) | Write, audit or rewrite copy so it does not sound AI generated, in English or Spanish |
+| <img src="skills/geo-aeo/assets/logo.svg" width="28" alt=""> [`geo-aeo`](skills/geo-aeo) | Write or rewrite content so AI engines cite it and answer boxes feature it |
 
 ## Use a skill
 
